@@ -1,0 +1,6 @@
+# Multi-PreCL dependencies
+# Python 3.11
+torch
+numpy
+pandas
+scikit-learn
